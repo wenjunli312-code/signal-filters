@@ -1,0 +1,3 @@
+add_executable(test_moving_average test_moving_average.cpp)
+target_link_libraries(test_moving_average PRIVATE signal_filters)
+add_test(NAME test_moving_average COMMAND test_moving_average)
