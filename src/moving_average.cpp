@@ -31,9 +31,9 @@ Vector3MovingAverage::Vector3MovingAverage(size_t window_size)
     : x_(window_size), y_(window_size), z_(window_size) {}
 
 void Vector3MovingAverage::addValue(const common_utils::Vector3& value) {
-    x_.addValue(value.x());
-    y_.addValue(value.y());
-    z_.addValue(value.z());
+    x_.addValue(value.x);
+    y_.addValue(value.y);
+    z_.addValue(value.z);
 }
 
 common_utils::Vector3 Vector3MovingAverage::getAverage() const {
